@@ -24,6 +24,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "App needs permission to access your camera in order to take pictures of your favourite places"
+        }
+      ],
+      "expo-sqlite"
+    ]
   }
 }
